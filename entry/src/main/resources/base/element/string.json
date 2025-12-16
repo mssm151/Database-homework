@@ -1,0 +1,32 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "社团广场"
+    },
+    {
+      "name": "welcome_logo",
+      "value": "社团广场"
+    },
+    {
+      "name": "recommend",
+      "value": "首页"
+    },
+    {
+      "name": "exam",
+      "value": "分类"
+    },
+    {
+      "name": "user_center",
+      "value": "我的"
+    }
+  ]
+}
