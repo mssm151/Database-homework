@@ -1,0 +1,1 @@
+https://www.modelscope.cn/models/Qwen/Qwen2.5-1.5B-Instruct/files
